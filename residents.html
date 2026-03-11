@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,63 +11,81 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header class="page-header">
-    <h1>Residents</h1>
-    <p>Meet our resident artists and DJs</p>
-</header>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="main.html" class="navbar-logo">PÅRALEŁ</a>
+            <ul class="navbar-menu">
+                <li><a href="main.html">Main</a></li>
+                <li><a href="residents.html">Residents</a></li>
+                <li><a href="merch.html">Merch</a></li>
+            </ul>
+        </div>
+    </nav>
 
-<main class="residents-page">
+    <header class="page-header">
+        <h1>Residents</h1>
+        <p>Meet our resident artists and DJs</p>
+    </header>
 
-    <!-- Фоновое видео -->
-    <video class="bg-video" autoplay muted loop playsinline>
-        <source src="Parallel_video.mp4" type="video/mp4">
-        Ваш браузер не поддерживает видео.
-    </video>
+    <main class="residents-page">
 
-    <!-- Полупрозрачная наложка, чтобы текст был читаемым -->
-    <div class="overlay"></div>
+        <!-- Фоновое видео -->
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="Parallel_video.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
 
-    <!-- Контент резидентов -->
-    <div class="residents-content">
+        <!-- Полупрозрачная наложка, чтобы текст был читаемым -->
+        <div class="overlay"></div>
 
-        <!-- Resident 1 -->
-         <section class="resident">
-            <img src="residents_photo/Kac.jpg" alt="K A T S U R A" class="resident-photo">
-            <h2>K A T S U R A</h2>
-            <p>Techno / DJ sets</p>
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
-                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1826703135&color=%23060606&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true">
-            </iframe>
-        </section>
+        <!-- Контент резидентов -->
+        <div class="residents-content">
 
-        <!-- Resident 2 -->
-        <section class="resident">
-            <img src="residents_photo/Ser.jpg" alt="Påraleł" class="resident-photo">
-            <h2>Påraleł</h2>
-            <p>Techno / SEROTONIN CRISIS</p>
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
-                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1641134092&color=%23060606&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true">
-            </iframe>
-        </section>
+            <!-- Resident 1 -->
+            <section class="resident">
+                <img src="residents_photo/Kac.jpg" alt="K A T S U R A" class="resident-photo">
+                <h2>K A T S U R A</h2>
+                <p>Techno / DJ sets</p>
+                <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+                    src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1826703135&color=%23060606&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true">
+                </iframe>
+            </section>
 
-        <section class="resident">
-            <img src="residents_photo/Draag.jpg" alt="DRAAG" class="resident-photo">
-            <h2>DRAAG</h2>
-            <p>Techno / SCAPEGHXST X DRAAG - EXECUTION</p>
-            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
-                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2183028951&color=%23060606&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true">
-            </iframe>
-            <div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Share Tech Mono, monospace; font-weight: 100;">
-                <a href="https://soundcloud.com/draag" title="DRAAG" target="_blank" style="color: #cccccc; text-decoration: none;">DRAAG</a> ·
-                <a href="https://soundcloud.com/draag/scapeghxst-x-draag" title="SCAPEGHXST X DRAAG - EXECUTION" target="_blank" style="color: #cccccc; text-decoration: none;">SCAPEGHXST X DRAAG - EXECUTION</a>
-            </div>
-        </section>
+            <!-- Resident 2 -->
+            <section class="resident">
+                <img src="residents_photo/Ser.jpg" alt="Påraleł" class="resident-photo">
+                <h2>SEROTONIN CRISIS</h2>
+                <p>Techno</p>
+                <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+                    src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1641134092&color=%23060606&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true">
+                </iframe>
+            </section>
 
-    </div>
+            <section class="resident">
+                <img src="residents_photo/Draag.jpg" alt="DRAAG" class="resident-photo">
+                <h2>DRAAG</h2>
+                <p>Techno / SCAPEGHXST X DRAAG - EXECUTION</p>
+                <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+                    src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2183028951&color=%23060606&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true">
+                </iframe>
+                <div
+                    style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Share Tech Mono, monospace; font-weight: 100;">
+                    <a href="https://soundcloud.com/draag" title="DRAAG" target="_blank"
+                        style="color: #cccccc; text-decoration: none;">DRAAG</a> ·
+                    <a href="https://soundcloud.com/draag/scapeghxst-x-draag" title="SCAPEGHXST X DRAAG - EXECUTION"
+                        target="_blank" style="color: #cccccc; text-decoration: none;">SCAPEGHXST X DRAAG -
+                        EXECUTION</a>
+                </div>
+            </section>
 
-</main>
+        </div>
+
+    </main>
 
 </body>
+
 </html>
